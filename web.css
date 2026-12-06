@@ -78,3 +78,12 @@ button:hover {
     background-color: #ff4757;
     transform: scale(1.1);
 }
+#wattsapp {
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
